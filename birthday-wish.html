@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#030914">
-    <title>Make a Birthday Wish</title>
+    <meta name="theme-color" content="#18051f">
+    <title>A Wish Kept in the Heart</title>
     <style>
         :root {
             color-scheme: dark;
@@ -26,9 +26,9 @@
             overflow-x: hidden;
             place-items: center;
             background:
-                radial-gradient(ellipse at 50% 0%, rgba(62, 150, 230, 0.17), transparent 48%),
-                radial-gradient(ellipse at 5% 90%, rgba(42, 93, 164, 0.15), transparent 42%),
-                linear-gradient(145deg, #030914, #081a2e 52%, #020710);
+                radial-gradient(ellipse at 50% 0%, rgba(255, 158, 174, 0.26), transparent 48%),
+                radial-gradient(ellipse at 10% 90%, rgba(146, 92, 255, 0.24), transparent 42%),
+                linear-gradient(145deg, #18051f, #3a124c 52%, #12051d);
         }
         
         .tiny-hearts {
@@ -43,12 +43,24 @@
         .tiny-hearts span {
             position: absolute;
             font-size: clamp(0.8rem, 1.5vw, 1.4rem);
-            color: rgba(255, 0, 0, 0.9);
-            text-shadow: 0 0 12px rgba(0, 0, 0, 0.7), 0 0 18px rgba(255, 0, 0, 0.7);
+            color: #ffc08a !important;
+            text-shadow: 0 0 12px rgba(255, 192, 138, 0.7), 0 0 18px rgba(255, 126, 169, 0.8) !important;
             opacity: 0;
             animation: float-heart var(--dur, 12s) linear infinite;
             animation-delay: var(--delay, 0s);
         }
+
+        body > .tiny-hearts:not(.box-hearts) > span { top: 100% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 1) { left: 3% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 2) { left: 13% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 3) { left: 23% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 4) { left: 33% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 5) { left: 43% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 6) { left: 53% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 7) { left: 63% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 8) { left: 73% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n + 9) { left: 83% !important; }
+        body > .tiny-hearts:not(.box-hearts) > span:nth-child(10n) { left: 93% !important; }
 
         .tiny-hearts span::before {
             content: "";
@@ -96,7 +108,7 @@
         .back-link {
             display: inline-block;
             margin-bottom: 30px;
-            color: #9bdcff;
+            color: #ffc08a;
             text-decoration: none;
         }
 
@@ -112,7 +124,7 @@
         }
 
         .eyebrow {
-            color: #83cfff;
+            color: #ffca7a;
             font-size: 0.8rem;
             letter-spacing: 0.3em;
             text-transform: uppercase;
@@ -120,32 +132,32 @@
 
         h1 {
             margin: 10px 0;
-            color: #e6f5ff;
+            color: #fff1f4;
             font: 500 clamp(2.5rem, 8vw, 5rem)/1.1 Georgia, "Times New Roman", serif;
-            text-shadow: 0 0 32px rgba(82, 171, 238, 0.55);
+            text-shadow: 0 0 32px rgba(255, 126, 169, 0.7);
         }
 
         header p {
-            color: #b9d1e6;
+            color: #edccdf;
         }
 
         .wish-card {
             padding: clamp(26px, 6vw, 48px) 20px;
-            border: 1px solid rgba(143, 207, 250, 0.55);
+            border: 1px solid rgba(255, 196, 122, 0.65);
             border-radius: 24px;
-            background: rgba(6, 16, 30, 0.97);
-            box-shadow: 0 0 28px rgba(47, 145, 221, 0.13), 0 18px 48px rgba(0, 0, 0, 0.45);
+            background: linear-gradient(145deg, rgba(62, 20, 78, 0.96), rgba(35, 9, 48, 0.96));
+            box-shadow: 0 0 30px rgba(255, 120, 170, 0.24), 0 18px 48px rgba(0, 0, 0, 0.45);
             text-align: center;
         }
 
         .wish-card h2 {
             margin: 0;
-            color: #e6f5ff;
+            color: #ffe5ad;
             font: 500 1.7rem Georgia, "Times New Roman", serif;
         }
 
         .wish-card p {
-            color: #bfd5e8;
+            color: #edcfdf;
             line-height: 1.6;
         }
 
@@ -154,10 +166,10 @@
             width: 42px;
             height: 84px;
             margin: 38px auto 28px;
-            border: 1px solid rgba(225, 243, 255, 0.8);
+            border: 1px solid rgba(255, 221, 175, 0.9);
             border-radius: 8px 8px 5px 5px;
-            background: linear-gradient(90deg, #1a486c, #5b8099 48%, #1a486c);
-            box-shadow: 0 8px 22px rgba(54, 133, 190, 0.2);
+            background: linear-gradient(90deg, #d84e72, #ffb36b 48%, #d84e72);
+            box-shadow: 0 8px 22px rgba(255, 126, 169, 0.32);
         }
 
         .candle::before {
@@ -199,11 +211,11 @@
         .wish-button {
             min-height: 48px;
             padding: 11px 22px;
-            border: 1px solid rgba(143, 207, 250, 0.75);
+            border: 1px solid rgba(255, 205, 136, 0.82);
             border-radius: 999px;
-            color: #f3fbff;
-            background: linear-gradient(135deg, #1a4f76, #102448);
-            box-shadow: 0 0 18px rgba(69, 157, 225, 0.18);
+            color: #35113a;
+            background: linear-gradient(135deg, #ffd68a, #ff8aaa);
+            box-shadow: 0 0 20px rgba(255, 156, 177, 0.38);
             font: inherit;
             font-weight: 700;
             cursor: pointer;
@@ -214,7 +226,7 @@
         }
 
         .wish-button:focus-visible {
-            outline: 3px solid #a8e1ff;
+            outline: 3px solid #ffd68a;
             outline-offset: 3px;
         }
 
@@ -225,8 +237,35 @@
 
         .wish-message {
             margin: 20px 0 0;
-            color: #a8e1ff !important;
+            color: #ffd68a !important;
             font-weight: 700;
+        }
+
+        .finale-action {
+            display: flex;
+            justify-content: center;
+            margin-top: 24px;
+        }
+
+        .finale-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 11px 22px;
+            border: 1px solid rgba(255, 205, 136, 0.82);
+            border-radius: 999px;
+            color: #35113a;
+            background: linear-gradient(135deg, #ffd68a, #ff8aaa);
+            box-shadow: 0 0 20px rgba(255, 156, 177, 0.38);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .finale-link:hover,
+        .finale-link:focus-visible {
+            filter: brightness(1.1);
+            text-decoration: underline;
         }
 
         .confetti-layer {
@@ -268,7 +307,7 @@
                 scroll-behavior: auto !important;
             }
         }
-        tiny-hearts.box-hearts {
+        .tiny-hearts.box-hearts {
             position: absolute;
             inset: 0;
             z-index: -1;
@@ -279,8 +318,8 @@
 
         .tiny-hearts.box-hearts span {
             font-size: 0.7rem;
-            color: rgba(0, 0, 0, 0.9);
-            text-shadow: 0 0 10px rgba(255, 0, 0, 0.8), 0 0 16px rgba(0, 0, 0, 0.6);
+            color: #ffd68a !important;
+            text-shadow: 0 0 10px rgba(255, 214, 138, 0.8), 0 0 16px rgba(255, 138, 170, 0.7) !important;
             animation: box-heart-float var(--dur, 7s) ease-in-out infinite;
             animation-delay: var(--delay, 0s);
         }
@@ -360,20 +399,23 @@
         <a class="back-link" href="memories.html">← Back to our memories</a>
 
         <header>
-            <div class="eyebrow">A little birthday moment</div>
-            <h1>Make a Wish</h1>
-            <p>Take a breath, think of something wonderful, and make it your wish.</p>
+            <div class="eyebrow">One last moment, just for you</div>
+            <h1>If Wishes Could Speak</h1>
+            <p>There are feelings too quiet for words, and today is the day I place one of them here for you.</p>
         </header>
 
         <section class="wish-card" aria-labelledby="wish-heading">
-            <h2 id="wish-heading">What do you wish for?</h2>
+            <h2 id="wish-heading">A Small Wish From a Full Heart</h2>
             <div class="candle" aria-hidden="true">
                 <span class="candle-flame"></span>
             </div>
-            <p>Close your eyes, make a wish, then tap the button to blow out the candle.</p>
-            <button class="wish-button" id="make-wish" type="button">Make a wish ✨</button>
-            <p class="wish-message" id="wish-message" role="status" hidden>Happiiiieeeeeeesssssstttttttttttt  birthhhhhddddaaaaaayyyyy!!!!!! 💌🎉</p>
+            <p>Not every beautiful wish needs to be spoken aloud. Close your eyes and carry with you the hope that you will always be safe, cherished, and proud of the person you are becoming.</p>
+            <button class="wish-button" id="make-wish" type="button">Let the Wish Fly ✨</button>
+            <p class="wish-message" id="wish-message" role="status" hidden>As the candle goes out, may this little wish stay with you during gentle days, and all the love your heart deserves. 💌🎉</p>
         </section>
+        <div class="finale-action">
+            <a class="finale-link" href="birthday-finale.html">One Last Note For You ✨</a>
+        </div>
     </main>
 
     <script>
@@ -382,12 +424,12 @@
         const wishCard = document.querySelector(".wish-card");
         const wishCelebration = document.getElementById("wish-celebration");
         const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        const confettiColors = ["#c9eeff", "#8fd7ff", "#fff2c9", "#5da7e8", "#d6f1ff"];
+        const confettiColors = ["#ffd7e3", "#ffb5c7", "#fff2c9", "#ff8aa5", "#ffe9f0"];
 
         makeWishButton.addEventListener("click", () => {
             wishCard.classList.add("wish-made");
             makeWishButton.disabled = true;
-            makeWishButton.textContent = "Wish made!";
+            makeWishButton.textContent = "Your Wish Is Held!";
             wishMessage.hidden = false;
 
             if (reducedMotion) {

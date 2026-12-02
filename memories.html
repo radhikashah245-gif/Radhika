@@ -86,7 +86,7 @@
         .page {
             position: relative;
             z-index: 1;
-            width: min(100%, 1000px);
+            width: min(100%, 760px);
             margin: 0 auto;
         }
 
@@ -127,9 +127,9 @@
 
         .memories {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-            gap: 24px;
-            max-width: 1000px;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+            gap: 18px;
+            max-width: 760px;
             margin: 0 auto;
         }
 
@@ -139,7 +139,7 @@
             min-width: 0;
             overflow: hidden;
             border: 1px solid rgba(255, 159, 188, 0.55);
-            border-radius: 20px;
+            border-radius: 16px;
             background: rgba(36, 12, 27, 0.82);
             box-shadow: 0 0 28px rgba(231, 39, 101, 0.2), 0 18px 48px rgba(0, 0, 0, 0.3);
             animation: rise-in 700ms ease both;
@@ -157,13 +157,14 @@
             display: block;
             width: 100%;
             height: auto;
-            aspect-ratio: auto;
+            aspect-ratio: 16 / 9;
             background: linear-gradient(135deg, #210d1c, #3b1027);
-            object-fit: contain;
+            border: 0;
+            object-fit: cover;
         }
 
         .memory-caption {
-            padding: 16px 18px 18px;
+            padding: 12px 14px 14px;
         }
 
         .memory-caption h2 {
@@ -183,6 +184,33 @@
             color: #cbaab6;
             font-size: 0.85rem;
             text-align: center;
+        }
+
+        .wish-page-action {
+            display: flex;
+            justify-content: center;
+            margin-top: 32px;
+        }
+
+        .wish-page-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 10px 20px;
+            border: 1px solid rgba(255, 159, 188, 0.75);
+            border-radius: 999px;
+            color: #fff0f4;
+            background: linear-gradient(135deg, #c92256, #74164f);
+            box-shadow: 0 0 18px rgba(231, 39, 101, 0.28);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .wish-page-link:hover,
+        .wish-page-link:focus-visible {
+            filter: brightness(1.12);
+            text-decoration: underline;
         }
 
         @keyframes rise-in {
@@ -224,26 +252,6 @@
 
         .tiny-hearts.box-hearts span::before {
             display: none;
-        }
-
-        .wish-page-link {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 46px;
-            padding: 10px 18px;
-            border: 1px solid rgba(255, 159, 188, 0.75);
-            border-radius: 999px;
-            color: #fff0f4;
-            background: linear-gradient(135deg, #c92256, #74164f);
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        .wish-page-link:hover,
-        .wish-page-link:focus-visible {
-            filter: brightness(1.12);
-            text-decoration: underline;
         }
 
         @keyframes box-heart-float {
@@ -316,7 +324,7 @@
 
         <section class="memories" id="memory-videos" aria-label="Memory videos">
             <article class="memory-card" id="memory-01">
-                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/memory-01.jpg" aria-label="Memory video one" src="video%2001.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video one" src="video%2001.mp4">
                     This browser cannot play video 01.mp4.
                 </video>
                 <div class="memory-caption">
@@ -326,17 +334,17 @@
             </article>
 
             <article class="memory-card" id="memory-02">
-                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/memory-02.jpg" aria-label="Memory video two" src="video%2002.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video two" src="video%2002.mp4">
                     This browser cannot play video 02.mp4.
                 </video>
                 <div class="memory-caption">
                     <h2>My Favorite Place Is Beside You</h2>
-                    <p>Sharing the music, a little dance, and a moment I wish could last longer.</p>
+                    <p>Sharing the music, and a moment I wish could last longer.</p>
                 </div>
             </article>
 
             <article class="memory-card" id="memory-03">
-                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/memory-03.jpg" aria-label="Memory video three" src="video%2003.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video three" src="video%2003.mp4">
                     This browser cannot play video 03.mp4.
                 </video>
                 <div class="memory-caption">
@@ -346,7 +354,7 @@
             </article>
 
             <article class="memory-card" id="memory-04">
-                <video class="memory-video" controls playsinline preload="metadata" aria-label="Memory video four" src="video%2004.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video four" src="video%2004.mp4">
                     This browser cannot play video 04.mp4.
                 </video>
                 <div class="memory-caption">
@@ -354,9 +362,8 @@
                     <p>No grand plans needed—being close to you is already my favorite moment.</p>
                 </div>
             </article>
-
             <article class="memory-card" id="memory-05">
-                <video class="memory-video" controls playsinline preload="metadata" aria-label="Memory video five" src="video%2005.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video five" src="video%2005.mp4">
                     This browser cannot play video 05.mp4.
                 </video>
                 <div class="memory-caption">
@@ -364,9 +371,8 @@
                     <p>A simple evening, your smile nearby, and a memory I’ll keep close.</p>
                 </div>
             </article>
-
             <article class="memory-card" id="memory-06">
-                <video class="memory-video" controls playsinline preload="metadata" aria-label="Memory video six" src="video%2006.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video six" src="video%2006.mp4">
                     This browser cannot play video 06.mp4.
                 </video>
                 <div class="memory-caption">
@@ -374,9 +380,8 @@
                     <p>From quiet closeness to little celebrations, every moment with you feels like home.</p>
                 </div>
             </article>
-
             <article class="memory-card" id="memory-07">
-                <video class="memory-video" controls playsinline preload="metadata" aria-label="Memory video seven" src="video%2007.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video seven" src="video%2007.mp4">
                     This browser cannot play video 07.mp4.
                 </video>
                 <div class="memory-caption">
@@ -385,7 +390,7 @@
                 </div>
             </article>
             <article class="memory-card" id="memory-09">
-                <video class="memory-video" controls playsinline preload="metadata" aria-label="Memory video nine" src="video%2009.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video nine" src="video%2009.mp4">
                     This browser cannot play video 09.mp4.
                 </video>
                 <div class="memory-caption">
@@ -394,7 +399,7 @@
                 </div>
             </article>
             <article class="memory-card" id="memory-10">
-                <video class="memory-video" controls playsinline preload="metadata" aria-label="Memory video ten" src="video%2010.mp4">
+                <video class="memory-video" controls playsinline preload="metadata" poster="memory-previews/romantic-cover.svg" aria-label="Memory video ten" src="video%2010.mp4">
                     This browser cannot play video 10.mp4.
                 </video>
                 <div class="memory-caption">
@@ -402,12 +407,12 @@
                     <p>Another little moment with you, tucked safely in my heart.</p>
                 </div>
             </article>
-
         </section>
 
-        <div class="actions" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; justify-content: center;">
+        <div class="wish-page-action">
             <a class="wish-page-link" href="birthday-wish.html">Make a Birthday Wish ✨</a>
         </div>
+
     </main>
     <script src="music.js"></script>
 </body>

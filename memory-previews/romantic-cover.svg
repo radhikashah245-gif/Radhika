@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d183d"/>
+      <stop offset="0.55" stop-color="#a72a58"/>
+      <stop offset="1" stop-color="#e98daf"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffd9e6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffd9e6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="180" cy="150" r="230" fill="url(#glow)" opacity="0.55"/>
+  <circle cx="1120" cy="650" r="280" fill="url(#glow)" opacity="0.45"/>
+  <path d="M640 470C510 390 430 315 430 220C430 130 540 95 640 205C740 95 850 130 850 220C850 315 770 390 640 470Z" fill="#fff0f5" opacity="0.92"/>
+  <path d="M640 430C546 370 482 313 482 247C482 183 559 160 640 250C721 160 798 183 798 247C798 313 734 370 640 430Z" fill="#c92a62" opacity="0.72"/>
+  <text x="640" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="8" fill="#ffe7ef">A MOMENT FROM US</text>
+  <text x="640" y="545" text-anchor="middle" font-family="Georgia, serif" font-size="58" fill="#fff7fa">You still live in my favorite memories</text>
+  <text x="640" y="610" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="26" letter-spacing="3" fill="#ffe1eb">NEENDPAGLU  •  ALWAYS SPECIAL</text>
+</svg>
